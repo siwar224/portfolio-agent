@@ -752,7 +752,7 @@
       ],
       "featured": false,
       "in_portfolio": false,
-      "status": "In progress",
+      "status": "Work in progress",
       "period": "Nov 2026 - present",
       "context": "Personal project (GitHub only)",
       "pitch": "RAG API that answers questions about HR policy documents.",
@@ -762,7 +762,10 @@
       "role": "Designed and building solo.",
       "highlights": [
         "Project structured for evaluation from the start: source documents, metadata manifest and a gold Q&A set (rag_questions_gold.jsonl).",
-        "Quality tooling: ruff linting and pytest."
+        "Quality tooling: ruff linting and pytest.",
+        "Integrated Qdrant and local embeddings (bge-m3) with profile-aware retrieval and version filtering for HR documents.",
+        "Built an answer generation pipeline supporting Gemini and local Qwen with strict JSON output and citation validation.",
+        "Added an evaluation framework with 32 gold questions, automated metrics, and an evaluation dashboard at /dashboard."
       ],
       "stack": [
         "Python 3.11",
@@ -770,7 +773,11 @@
         "Uvicorn",
         "RAG",
         "ruff",
-        "pytest"
+        "pytest",
+        "Qdrant",
+        "Gemini",
+        "Qwen",
+        "HTML"
       ],
       "results": [],
       "links": {
@@ -785,8 +792,7 @@
       "good_for_roles": [
         "AI Engineer",
         "Python backend"
-      ],
-      "_todo": "Early-stage repo: complete the description once the RAG pipeline (embeddings, vector store, LLM) is implemented."
+      ]
     },
     {
       "id": "ecoevents",
@@ -977,7 +983,9 @@
         "Created a real-time booking experience ('Prenota') with a dynamic table setting, spiral time dial, and an interactive floor plan for table selection.",
         "Ensured accessibility with full keyboard support, visible focus, 44 px touch targets, WCAG AA contrast, and `prefers-reduced-motion` respected.",
         "Utilized Next.js 15 App Router with static rendering, React 19, and TypeScript for a robust and performant application.",
-        "Integrated GSAP 3 (ScrollTrigger, SplitText) and Lenis for advanced scroll-driven animations and smooth scrolling."
+        "Integrated GSAP 3 (ScrollTrigger, SplitText) and Lenis for advanced scroll-driven animations and smooth scrolling.",
+        "Implemented 'La sala', a service view for team management to track the room, table statuses, and pre-ordered dishes during service.",
+        "Integrated Docker support with a packaging workflow publishing container images to GitHub Packages."
       ],
       "stack": [
         "Next.js 15",
@@ -989,7 +997,13 @@
         "Node.js",
         "HTML",
         "CSS",
-        "JavaScript"
+        "JavaScript",
+        "PostgreSQL",
+        "Neon",
+        "Docker",
+        "Resend",
+        "Vitest",
+        "Playwright"
       ],
       "results": [],
       "links": {
@@ -1007,8 +1021,7 @@
         "Animation Developer",
         "Full-stack Developer"
       ],
-      "source": "github-sync",
-      "_todo": "Added automatically from GitHub: review the wording and add results if any."
+      "source": "github-sync"
     },
     {
       "id": "velours",
@@ -1143,6 +1156,58 @@
         "UI/UX Engineer",
         "Full-stack Developer (Frontend focus)",
         "Web Animator"
+      ],
+      "source": "github-sync",
+      "_todo": "Added automatically from GitHub: review the wording and add results if any."
+    },
+    {
+      "id": "gira-whatsapp-agent",
+      "name": "GIRA WhatsApp Agent - Automated reservation and customer support assistant for restaurants",
+      "category": [
+        "AI",
+        "Web Development",
+        "Automation"
+      ],
+      "featured": false,
+      "in_portfolio": false,
+      "period": "2026-11",
+      "context": "Personal project",
+      "pitch": "A Python service powered by Claude Sonnet that handles customer interactions and booking management for the GIRA - Pasta & Mare restaurant via WhatsApp.",
+      "problem": "Restaurants need to manage customer queries, bookings, cancellations, and waiting lists on WhatsApp without overwhelming staff or missing messages.",
+      "solution": "An automated WhatsApp agent that answers customer questions in their language using restaurant data, handles bookings via the GIRA API, and seamlessly hands over to human staff when needed.",
+      "workflow": [
+        "Receives inbound WhatsApp events through a webhook endpoint",
+        "Waits for a configurable delay to let restaurant staff reply first",
+        "Processes customer messages using Claude Sonnet and business facts",
+        "Manages table bookings, cancellations, and waiting lists via the GIRA API",
+        "Performs maintenance runs periodically to handle delayed replies"
+      ],
+      "role": "Designed and built the Python WhatsApp service, integrating Claude Sonnet and the GIRA API for automated customer interactions and reservations.",
+      "highlights": [
+        "Integrated Claude Sonnet through the CodeWords proxy to handle multilingual customer queries and booking flows.",
+        "Implemented a team-first response delay mechanism to let restaurant staff answer before the agent steps in.",
+        "Connected the agent to the GIRA website API to securely manage table bookings, lookups, and cancellations.",
+        "Added a handover feature that silences the agent and notifies staff when a customer asks for a person or makes a complaint."
+      ],
+      "stack": [
+        "Python",
+        "Claude Sonnet",
+        "CodeWords"
+      ],
+      "results": [],
+      "links": {
+        "demo": null,
+        "repo": "https://github.com/siwar224/gira-whatsapp-agent",
+        "video": null
+      },
+      "portfolio": {
+        "page": null,
+        "anchor": null
+      },
+      "good_for_roles": [
+        "Backend Engineer",
+        "AI Engineer",
+        "Full Stack Engineer"
       ],
       "source": "github-sync",
       "_todo": "Added automatically from GitHub: review the wording and add results if any."
